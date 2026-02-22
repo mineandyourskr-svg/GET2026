@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GET 연구회 | 함께성장 · AI·디지털 수업혁신</title>
+  <meta name="description" content="GET 연구회 안내/모집 원페이지" />
+  <meta name="theme-color" content="#0b0f14" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip" href="#content">본문으로 건너뛰기</a>
+
+  <header class="topbar" id="top">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <div class="brand__text">
+          <div class="brand__name">GET 연구회</div>
+          <div class="brand__meta">함께성장 · AI·디지털 수업혁신</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#about">소개</a>
+        <a href="#whatwedo">활동</a>
+        <a href="#plan">운영</a>
+        <a href="#join">참여</a>
+        <a class="btn btn--ghost" href="#apply">신청</a>
+      </nav>
+
+      <button class="menuBtn" type="button" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobileNav" hidden>
+      <a href="#about">소개</a>
+      <a href="#whatwedo">활동</a>
+      <a href="#plan">운영</a>
+      <a href="#join">참여</a>
+      <a href="#apply">신청</a>
+    </div>
+  </header>
+
+  <main id="content">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="kicker">GET · 2026 OPEN</p>
+          <h1 class="hero__title">
+            함께 만들고,<br />
+            함께 성장하는<br />
+            GET 연구회
+          </h1>
+          <p class="hero__desc">
+            교실에서 바로 쓰이는 AI·디지털 수업 아이디어를 함께 실험하고,
+            적용 가능한 자료로 정리해 나누는 실천형 연구회입니다.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#apply">참여 신청</a>
+            <a class="btn btn--soft" href="#about">연구회 소개</a>
+          </div>
+
+          <dl class="stats" aria-label="핵심 정보">
+            <div class="stat">
+              <dt>모집 기간</dt>
+              <dd>2026.02.22 ~ 2026.03.10 (예시)</dd>
+            </div>
+            <div class="stat">
+              <dt>대상</dt>
+              <dd>초·중등 교원(신규/경력 모두)</dd>
+            </div>
+            <div class="stat">
+              <dt>운영</dt>
+              <dd>월 1회 정기 모임 + 온라인 공유</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero__card" aria-label="요약 카드">
+          <div class="card">
+            <div class="card__head">
+              <div>
+                <div class="card__title">2026 GET 연구회 안내</div>
+                <div class="card__sub">핵심만 깔끔하게, 실행까지.</div>
+              </div>
+              <span class="pill">JOIN</span>
+            </div>
+
+            <div class="card__body">
+              <ul class="list">
+                <li><span class="dot"></span>수업 적용 사례 공유 · 피드백</li>
+                <li><span class="dot"></span>AI·디지털 도구 기반 자료 제작</li>
+                <li><span class="dot"></span>공동 프로젝트(수업·평가·기록)</li>
+              </ul>
+
+              <div class="divider"></div>
+
+              <div class="miniGrid">
+                <div class="mini">
+                  <div class="mini__k">모임 방식</div>
+                  <div class="mini__v">오프라인+온라인</div>
+                </div>
+                <div class="mini">
+                  <div class="mini__k">활동 결과</div>
+                  <div class="mini__v">자료/사례집</div>
+                </div>
+                <div class="mini">
+                  <div class="mini__k">분야</div>
+                  <div class="mini__v">AI·디지털 수업</div>
+                </div>
+                <div class="mini">
+                  <div class="mini__k">참여</div>
+                  <div class="mini__v">자율·협업</div>
+                </div>
+              </div>
+
+              <div class="card__cta">
+                <a class="btn btn--primary btn--full" href="#apply">지금 신청하기</a>
+                <button class="btn btn--ghost btn--full" type="button" id="copyLinkBtn">
+                  페이지 링크 복사
+                </button>
+                <p class="hint" id="copyHint" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="hero__glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__kicker">ABOUT GET</p>
+          <h2 class="section__title">GET 연구회는 이런 팀입니다</h2>
+          <p class="section__desc">
+            “교실에 바로 적용”을 기준으로, 작은 실험을 빠르게 공유하고
+            자료를 함께 다듬어 실제 수업으로 확장합니다.
+          </p>
+        </header>
+
+        <div class="grid3">
+          <article class="feature">
+            <h3>현장 중심</h3>
+            <p>수업·평가·기록에서 바로 써보고, 효과와 한계를 솔직하게 나눕니다.</p>
+          </article>
+          <article class="feature">
+            <h3>협업 제작</h3>
+            <p>개별 자료를 모아 공동 템플릿으로 정리하고, 재사용 가능한 형태로 남깁니다.</p>
+          </article>
+          <article class="feature">
+            <h3>공유 확산</h3>
+            <p>정리된 결과물을 사례집/발표/나눔으로 확산해 더 많은 교실로 연결합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT WE DO -->
+    <section class="section section--alt" id="whatwedo">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__kicker">WHAT WE DO</p>
+          <h2 class="section__title">주요 활동</h2>
+          <p class="section__desc">연구회 운영 목적에 맞게 항목만 바꾸면 됩니다.</p>
+        </header>
+
+        <div class="timeline">
+          <div class="slot">
+            <div class="slot__time">1</div>
+            <div class="slot__body">
+              <div class="slot__title">수업 설계 · 실험</div>
+              <div class="slot__desc">AI·디지털 도구를 수업 흐름에 자연스럽게 연결합니다.</div>
+            </div>
+          </div>
+
+          <div class="slot">
+            <div class="slot__time">2</div>
+            <div class="slot__body">
+              <div class="slot__title">사례 공유 · 피드백</div>
+              <div class="slot__desc">동료 피드백으로 수업안을 빠르게 개선합니다.</div>
+            </div>
+          </div>
+
+          <div class="slot">
+            <div class="slot__time">3</div>
+            <div class="slot__body">
+              <div class="slot__title">자료 제작 · 템플릿화</div>
+              <div class="slot__desc">누구나 재사용 가능한 자료(문서/슬라이드/활동지)로 정리합니다.</div>
+            </div>
+          </div>
+
+          <div class="slot">
+            <div class="slot__time">4</div>
+            <div class="slot__body">
+              <div class="slot__title">나눔 · 확산</div>
+              <div class="slot__desc">공유회/연수/온라인 게시로 현장 확산을 시도합니다.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLAN -->
+    <section class="section" id="plan">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__kicker">OPERATION</p>
+          <h2 class="section__title">운영 방식</h2>
+          <p class="section__desc">“과하지 않게, 하지만 빠지지 않게” 운영 구조를 제공합니다.</p>
+        </header>
+
+        <div class="grid3">
+          <article class="feature">
+            <h3>정기 모임</h3>
+            <p>월 1회(예시) 오프라인 또는 온라인으로 핵심 공유와 다음 실천 과제를 정합니다.</p>
+          </article>
+          <article class="feature">
+            <h3>온라인 공유</h3>
+            <p>자료/후기/기록을 공동 공간에 업로드하고, 간단한 피드백으로 개선합니다.</p>
+          </article>
+          <article class="feature">
+            <h3>성과 정리</h3>
+            <p>학기 말에 수업 사례와 자료를 묶어 “결과물”로 남깁니다(사례집/발표).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN -->
+    <section class="section section--alt" id="join">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__kicker">WHO CAN JOIN</p>
+          <h2 class="section__title">이런 선생님과 함께하고 싶습니다</h2>
+          <p class="section__desc">조건이 아니라, “지향”입니다. 부담 없이 시작하셔도 됩니다.</p>
+        </header>
+
+        <div class="grid3">
+          <article class="person">
+            <div class="avatar" aria-hidden="true">1</div>
+            <div class="person__name">현장에서 바로 해보고 싶은 분</div>
+            <div class="person__meta">수업·평가·기록</div>
+            <p class="person__desc">작게라도 적용해보고, 결과를 나누고 싶은 선생님</p>
+          </article>
+
+          <article class="person">
+            <div class="avatar" aria-hidden="true">2</div>
+            <div class="person__name">함께 자료를 만들고 싶은 분</div>
+            <div class="person__meta">공동 템플릿</div>
+            <p class="person__desc">나만의 자료를 ‘공유 가능한 자료’로 다듬어보고 싶은 선생님</p>
+          </article>
+
+          <article class="person">
+            <div class="avatar" aria-hidden="true">3</div>
+            <div class="person__name">나눔과 성장에 관심 있는 분</div>
+            <div class="person__meta">공유·확산</div>
+            <p class="person__desc">연수/나눔/발표로 경험을 확산하며 성장하고 싶은 선생님</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPLY -->
+    <section class="section" id="apply">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__kicker">APPLY</p>
+          <h2 class="section__title">참여 신청</h2>
+          <p class="section__desc">
+            신청 폼(구글폼/네이버폼) 링크만 연결하면 운영이 끝납니다.
+          </p>
+        </header>
+
+        <div class="apply">
+          <div class="apply__box">
+            <h3>신청 링크</h3>
+            <p class="muted">아래 버튼의 링크를 연구회 신청 폼 링크로 바꿔주세요.</p>
+
+            <div class="apply__actions">
+              <a class="btn btn--primary" href="https://forms.gle/" target="_blank" rel="noreferrer">
+                GET 연구회 신청하기
+              </a>
+              <a class="btn btn--ghost" href="#top">맨 위로</a>
+            </div>
+
+            <div class="apply__info">
+              <div><span class="label">안내</span> 신청 후 일정/운영 안내를 개별 전달합니다.</div>
+              <div><span class="label">문의</span> (예시) get.study.group@gmail.com</div>
+            </div>
+          </div>
+
+          <div class="apply__note">
+            <h3>운영 안내(예시)</h3>
+            <ul class="list list--tight">
+              <li><span class="dot"></span>참여는 “가능한 만큼” – 부담 없는 역할 분담</li>
+              <li><span class="dot"></span>자료는 공용 템플릿으로 정리해 재사용 가능하게</li>
+              <li><span class="dot"></span>학기 말 결과물(사례/자료)로 함께 마무리</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="brand brand--small">
+            <span class="brand__mark" aria-hidden="true"></span>
+            <div class="brand__text">
+              <div class="brand__name">GET 연구회</div>
+              <div class="brand__meta">함께성장 · 실천형 연구</div>
+            </div>
+          </div>
+          <p class="footer__copy">© <span id="year"></span> GET Study Group</p>
+        </div>
+
+        <div class="footer__right">
+          <a href="#top">Top</a>
+          <span class="sep">·</span>
+          <a href="#apply">Apply</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
